@@ -1,0 +1,12 @@
+# Ignore virtual environments
+ark_env/
+env/
+venv/
+
+# Ignore model outputs & caches
+ark_lora_model/
+outputs/
+*.bin
+*.safetensors
+*.pt
+__pycache__/
